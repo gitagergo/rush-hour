@@ -1,0 +1,15 @@
+# Rush Hour NxM - kezdo palya
+# size <sorok> <oszlopok>
+# exit <jarmu> <LEFT|RIGHT|UP|DOWN>  (A = humán céljármű, B = gépi céljármű)
+# turn <HUMAN|AI>                    (elhagyható, alapértelmezés: HUMAN)
+# Rács: '.' = üres mező, azonos betűk = egy jármű (hossza >= 2, egyenes vonalban)
+size 6 12
+exit A RIGHT
+exit B LEFT
+turn HUMAN
+..C..DD...E.
+..C...F...E.
+AA..G.F.H...
+....G..JH.BB
+.KKK...J.L..
+MM....NNNL..
